@@ -24,6 +24,6 @@ ports_description:
   443/tcp: "TeddyCloud API"
   8443/tcp: "TeddyCloud Web Interface (https)"
 map:
-  - addon_config:rw
+  - app_config:rw
   - media:rw
   - share:rw
